@@ -1,0 +1,594 @@
+/* МОБІЛЬНІ СТИЛІ ДЛЯ DERMASAFE */
+@media (max-width: 767px) {
+    /* Загальні стилі */
+    body {
+        font-size: 14px;
+        line-height: 1.4;
+    }
+    
+    .container {
+        padding-left: 15px;
+        padding-right: 15px;
+        max-width: 100%;
+    }
+    
+    /* Шапка */
+    header {
+        padding: 15px 0;
+    }
+    
+    .logo {
+        font-size: 18px;
+    }
+    
+    .nav-toggle {
+        display: block;
+        position: absolute;
+        right: 15px;
+        top: 15px;
+        z-index: 1000;
+    }
+    
+    .main-nav {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 80%;
+        height: 100vh;
+        background: white;
+        box-shadow: -5px 0 15px rgba(0,0,0,0.1);
+        padding: 70px 20px 30px;
+        transition: right 0.3s ease;
+        z-index: 999;
+    }
+    
+    .main-nav.active {
+        right: 0;
+    }
+    
+    .main-nav ul {
+        flex-direction: column;
+        gap: 0;
+    }
+    
+    .main-nav li {
+        margin: 0;
+        border-bottom: 1px solid #f0f0f0;
+    }
+    
+    .main-nav a {
+        display: block;
+        padding: 15px;
+        font-size: 16px;
+    }
+    
+    .nav-overlay {
+        display: none;
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: rgba(0,0,0,0.5);
+        z-index: 998;
+    }
+    
+    .nav-overlay.active {
+        display: block;
+    }
+    
+    /* Головна сторінка */
+    .hero h1 {
+        font-size: 28px;
+        line-height: 1.3;
+    }
+    
+    .hero p {
+        font-size: 16px;
+    }
+    
+    .features-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    .feature-card {
+        padding: 20px;
+    }
+    
+    /* Форми авторизації */
+    .auth-container {
+        padding: 25px 20px;
+        margin: 20px auto;
+    }
+    
+    .auth-form {
+        padding: 0;
+    }
+    
+    .form-group input {
+        padding: 12px;
+        font-size: 16px;
+    }
+    
+    /* Кабінет - контейнер */
+    .cabinet-container {
+        flex-direction: column;
+        margin: 15px auto;
+        gap: 15px;
+        min-height: auto;
+    }
+    
+    .cabinet-sidebar {
+        width: 100%;
+        padding: 20px 15px;
+        border-radius: 10px;
+    }
+    
+    .user-avatar {
+        width: 60px;
+        height: 60px;
+        font-size: 24px;
+    }
+    
+    .user-info h3 {
+        font-size: 16px;
+    }
+    
+    .cabinet-nav {
+        gap: 5px;
+    }
+    
+    .nav-item {
+        padding: 12px 15px;
+        font-size: 14px;
+    }
+    
+    .cabinet-content {
+        padding: 20px 15px;
+        border-radius: 10px;
+    }
+    
+    .page-header {
+        margin-bottom: 25px;
+        padding-bottom: 15px;
+    }
+    
+    .page-header h1 {
+        font-size: 22px;
+    }
+    
+    /* Дашборд */
+    .stats-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+    
+    .stat-card {
+        padding: 20px;
+        flex-direction: row;
+        align-items: center;
+        text-align: left;
+    }
+    
+    .stat-icon {
+        width: 50px;
+        height: 50px;
+        font-size: 22px;
+        flex-shrink: 0;
+    }
+    
+    .stat-info h3 {
+        font-size: 26px;
+    }
+    
+    .dashboard-actions {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    .action-card {
+        padding: 20px;
+    }
+    
+    /* Екзамен */
+    .exam-progress {
+        margin-bottom: 20px;
+    }
+    
+    .exam-question {
+        padding: 20px 15px;
+    }
+    
+    .question-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+    
+    .question-text {
+        font-size: 16px;
+        margin-bottom: 20px;
+    }
+    
+    .option-label {
+        padding: 15px;
+    }
+    
+    .question-navigation {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .question-navigation .btn {
+        width: 100%;
+    }
+    
+    /* Оплата */
+    .payment-container {
+        flex-direction: column;
+    }
+    
+    .payment-methods {
+        grid-template-columns: 1fr;
+    }
+    
+    .payment-method {
+        padding: 15px;
+    }
+    
+    .method-content {
+        gap: 12px;
+    }
+    
+    .method-icon {
+        width: 40px;
+        height: 40px;
+        font-size: 20px;
+    }
+    
+    /* Сертифікат */
+    .certificate {
+        padding: 20px 15px;
+    }
+    
+    .recipient-name h1 {
+        font-size: 24px;
+    }
+    
+    .certificate-details {
+        grid-template-columns: 1fr;
+        gap: 15px;
+        padding: 15px;
+    }
+    
+    .detail-item {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 5px;
+        padding: 10px 0;
+    }
+    
+    .certificate-signatures {
+        flex-direction: column;
+        gap: 30px;
+        margin: 30px 0;
+    }
+    
+    .signature-line {
+        width: 150px;
+    }
+    
+    .certificate-controls {
+        padding: 20px 15px;
+    }
+    
+    .control-group {
+        margin-bottom: 25px;
+        padding-bottom: 25px;
+    }
+    
+    .download-options {
+        flex-direction: column;
+    }
+    
+    .verification-info {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    
+    .share-buttons {
+        flex-direction: column;
+    }
+    
+    .share-btn {
+        width: 100%;
+        min-width: auto;
+    }
+    
+    .info-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+    
+    .certificate-actions {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    /* Профіль */
+    .profile-form {
+        max-width: 100%;
+    }
+    
+    .form-section {
+        margin-bottom: 25px;
+        padding-bottom: 20px;
+    }
+    
+    .form-actions {
+        flex-direction: column;
+    }
+    
+    /* Кнопки */
+    .btn {
+        padding: 12px 20px;
+        font-size: 15px;
+        width: 100%;
+        text-align: center;
+    }
+    
+    .btn-large {
+        padding: 14px 25px;
+    }
+    
+    /* Сповіщення */
+    .alert {
+        padding: 12px 15px;
+        margin-bottom: 20px;
+    }
+    
+    /* Футер */
+    footer {
+        padding: 25px 0 15px;
+    }
+    
+    .footer-content {
+        flex-direction: column;
+        gap: 25px;
+        text-align: center;
+    }
+    
+    .footer-links {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    /* Модальні вікна */
+    .modal-content {
+        margin: 20px;
+        padding: 20px;
+        width: calc(100% - 40px);
+    }
+    
+    .modal-header h3 {
+        font-size: 20px;
+    }
+    
+    /* Утиліти */
+    .text-center-mobile {
+        text-align: center;
+    }
+    
+    .hide-mobile {
+        display: none;
+    }
+    
+    .show-mobile {
+        display: block;
+    }
+}
+
+/* Планшети (768px - 991px) */
+@media (min-width: 768px) and (max-width: 991px) {
+    .container {
+        max-width: 720px;
+    }
+    
+    .cabinet-container {
+        flex-direction: row;
+        gap: 20px;
+    }
+    
+    .cabinet-sidebar {
+        width: 220px;
+    }
+    
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .dashboard-actions {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .features-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .certificate-details {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .info-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .main-nav ul {
+        gap: 15px;
+    }
+    
+    .main-nav a {
+        font-size: 14px;
+    }
+}
+
+/* Великі мобільні (480px - 767px) */
+@media (min-width: 480px) and (max-width: 767px) {
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .certificate-details {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .features-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .info-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Малі мобільні (до 479px) */
+@media (max-width: 479px) {
+    .hero h1 {
+        font-size: 24px;
+    }
+    
+    .hero p {
+        font-size: 14px;
+    }
+    
+    .btn {
+        padding: 10px 16px;
+        font-size: 14px;
+    }
+    
+    .stat-card {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .stat-icon {
+        margin-bottom: 10px;
+    }
+    
+    .watermark {
+        font-size: 20px;
+    }
+    
+    .recipient-name h1 {
+        font-size: 20px;
+    }
+    
+    .certificate-text {
+        font-size: 14px;
+    }
+    
+    .detail-item strong {
+        font-size: 16px;
+    }
+    
+    .payment-summary, .payment-form {
+        padding: 20px 15px;
+    }
+    
+    .summary-item {
+        font-size: 14px;
+    }
+    
+    .price {
+        font-size: 20px;
+    }
+}
+
+/* Орієнтація */
+@media (max-height: 600px) and (orientation: landscape) {
+    .cabinet-container {
+        min-height: auto;
+    }
+    
+    .cabinet-sidebar {
+        max-height: 300px;
+        overflow-y: auto;
+    }
+    
+    .user-avatar {
+        width: 50px;
+        height: 50px;
+        font-size: 20px;
+    }
+    
+    .nav-item {
+        padding: 8px 12px;
+        font-size: 13px;
+    }
+    
+    .certificate {
+        padding: 15px;
+    }
+    
+    .certificate-signatures {
+        margin: 20px 0;
+    }
+    
+    .seal-circle {
+        width: 80px;
+        height: 80px;
+    }
+    
+    .seal-circle span {
+        font-size: 10px;
+    }
+}
+
+/* Високі PPI екрани */
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+    .btn, input, select, textarea {
+        border-width: 0.5px;
+    }
+    
+    .certificate {
+        border-width: 1.5px;
+    }
+    
+    .signature-line {
+        height: 0.5px;
+    }
+}
+
+/* Темна тема (якщо підтримується) */
+@media (prefers-color-scheme: dark) {
+    .certificate {
+        background: #1a1a1a;
+        color: #ffffff;
+        border-color: #42947b;
+    }
+    
+    .watermark {
+        color: rgba(66, 148, 123, 0.2);
+    }
+    
+    .recipient-name h1 {
+        color: #ffffff;
+    }
+    
+    .certificate-text {
+        color: #cccccc;
+    }
+    
+    .detail-item span {
+        color: #999999;
+    }
+    
+    .detail-item strong {
+        color: #5baa92;
+    }
+    
+    .qr-placeholder {
+        background: linear-gradient(45deg, #2d6b5a, #1e4d3e);
+    }
+} 
